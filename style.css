@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+:root {
+  --font-family: "Outfit", sans-serif;
+  --second-family: "Inter", sans-serif;
+}
+header{
+    margin-left: 120px;
+    padding: 16px 100px;
+    width: 1440px;
+    height: 72px;
+    background: #f6f9fa;
+}
+ .container{
+    
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1240px;
+height: 40px;
+gap: 387px;
+}
+.container .btn1{
+    border: 1px solid #394867;
+border-radius: 12px;
+padding: 8px 13px;
+width: 173px;
+height: 40px;
+background: #394867;
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 125%;
+color: #fff;
+}
+.container h1{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 32px;
+line-height: 125%;
+color: #212a3e;
+}
+.container .btn2{
+border: 1px solid #394867 ;
+border-radius: 12px;
+padding: 8px 13px;
+width: 136px;
+height: 40px;
+background: #394867;
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 125%;
+color: #fff;
+}
+.container .btn1:active{
+    background-color: #536B9A;
+    transition: 0.1s;
+}
+.container .btn2:active{
+    background-color: #536B9A;
+    transition: 0.1s;
+}
+
+
+
+
+main {
+    margin-left: 60px;
+    margin-top: 48px;
+    padding: 0 100px 48px;
+width: 1440px;
+height: 844px;
+background-color:white;
+}
+.cotainer1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    width: 1240px;
+    height: 796px;
+
+    margin: 0 auto;
+    background-color: white;
+    gap: 24px;
+}
+.contact {
+    border-radius: 20px;
+    width: 380px;
+    height: 499px;
+}
+ .contact h1{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 26px;
+line-height: 123%;
+color: #212a3e;
+margin-bottom: 20px;
+margin-left: 10px;
+}
+.contact .img1{
+border-bottom: 1px solid rgba(57, 72, 103, 0.7);
+border-radius: 20px 20px 0 0;
+width: 380px;
+height: 217px;
+background: #394867;
+margin-left: 8px;
+}
+.contact .img2{
+    border-radius: 20px;
+padding: 16px;
+width: 380px;
+height: 298px;
+background: #f6f9fa;
+margin-left: 0px;
+}
+.contacts {
+    width: 836px;
+    height: 796px;
+    margin-left: 0;
+    margin-top: 0;
+   
+    border-radius: 20px;
+}
+
+.contacts h1{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 26px;
+line-height: 123%;
+color: #212a3e;
+margin-left: 330.5px;
+
+
+}
+.contacts img{
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
